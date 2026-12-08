@@ -42,3 +42,14 @@ No Tor setup needed:
 
 ## Security
 Learning project, not audited, no replay protection yet.
+
+## Notes
+- The host must be waiting before the guest joins
+- Next time, the host only runs `python3 chat.py host` (the address stays the same)
+- On the same network, the host also starts with `python3 chat.py host`
+- macOS and Windows are not tested yet
+
+## Troubleshooting
+- `hostname: No such file`: wait a few seconds and run the `cat` command again
+- `Operation not permitted` with torsocks: use the `.onion` address, not `127.0.0.1`
+- Tor connection fails: check that the host is still waiting, then retry
